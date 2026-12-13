@@ -1,20 +1,17 @@
 <!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
+This file is used to generate the project datasheet.
 -->
 
 ## How it works
 
-Explain how your project works
+FPGA-only test, not the AgilA32 ASIC. The AgilA32 RV32I core runs a short program from a ROM and uses the AgilA32 QSPI engine (single-line SPI,
+commands 0x03 read and 0x02 write) to write 8 bytes to each of the two PSRAM chips on the Tiny Tapeout QSPI Pmod, read them back and compare.
 
 ## How to test
 
-Explain how to use your project
+Plug the QSPI Pmod into the bidirectional Pmod connector, load the bitstream, enable the project, clock it at about 12 MHz and apply reset.
+The 7-segment display shows `-` while testing, then `P A S S` (PASS) or `F` and `1`, `2` or `3` (RAM A, RAM B or both failed).
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Tiny Tapeout QSPI Pmod (flash and two PSRAM chips).
