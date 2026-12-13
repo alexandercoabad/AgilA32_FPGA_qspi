@@ -1,3 +1,5 @@
+ ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+
 # AgilA32 QSPI Pmod FPGA test
 
 FPGA test of the AgilA32 RV32I core together with the AgilA32 QSPI engine on the Tiny Tapeout FPGA breakout (iCE40UP5K) and the Tiny Tapeout QSPI Pmod
