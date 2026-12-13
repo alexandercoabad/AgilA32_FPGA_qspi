@@ -9,7 +9,11 @@ Details, build and load steps: [HARDWARE_QSPI.md](HARDWARE_QSPI.md).
 
 
 
-https://github.com/user-attachments/assets/5d0653eb-1a3a-43cc-bc1a-ef39b8b9e575
+
+
+https://github.com/user-attachments/assets/8472c4ef-e602-469e-8c5d-3d6590079031
+
+
 
 
 
