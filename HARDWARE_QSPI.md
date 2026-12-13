@@ -15,10 +15,11 @@ at addresses 0 to 7, reads them back and compares. The result is on the demoboar
 Pins (same as the AgilA32 ASIC): uio[0] CS0 (flash, not used by this test), uio[1] MOSI/SD0, uio[2] MISO/SD1, uio[3] SCK,
 uio[4] SD2 and uio[5] SD3 (held high), uio[6] CS1 (PSRAM A), uio[7] CS2 (PSRAM B).
 
-Status: NOT yet run on the board. Done so far: simulation against a behavioral PSRAM model (`test/spi_ram_model.v`, a hand-written model, not a vendor
-model; PASS, and a dead RAM B is reported as `F 2`), cocotb test (PASS), and synthesis and place-and-route for the iCE40UP5K:
+Status: RUN ON HARDWARE 13 Dec 2026 (Tiny Tapeout FPGA breakout with the Tiny Tapeout QSPI Pmod): the display showed P A S S at a 12 MHz clock (set with `tt.clock_project_PWM(12000000)`), so both PSRAMs wrote and read back
+all 8 bytes correctly (video in the README). The fault case (F 1, F 2, F 3) was only checked in simulation (a dead RAM B is reported as `F 2`), not on hardware.
+Also done: simulation against a behavioral PSRAM model (`test/spi_ram_model.v`, a hand-written model, not a vendor model), cocotb test (PASS), and synthesis and place-and-route for the iCE40UP5K:
 4,292 of 5,280 logic cells (81 %), maximum clock about 16 MHz (nextpnr estimate; 12 MHz target passes).
-No hardware result is claimed until it has been seen on a real QSPI Pmod.
+Not tested: the flash chip on the Pmod.
 
 ## Clock
 
