@@ -13,7 +13,6 @@ https://github.com/user-attachments/assets/5d0653eb-1a3a-43cc-bc1a-ef39b8b9e575
 
 
 
-**Status:** simulated and place-and-routed (4,292 of 5,280 logic cells, about 16 MHz maximum clock); not yet run on the QSPI Pmod.
-The simulation uses a hand-written PSRAM model, not a vendor model.
+**Status:** simulated and place-and-routed (4,292 of 5,280 logic cells, about 16 MHz maximum clock); ran on the QSPI Pmod as shown in the video above.
 
 Files: `src/` (design), `test/` (cocotb test and a self-checking Icarus Verilog bench), `tools/` (program builder), `info.yaml`, `.github/workflows/` (`fpga` builds the bitstream; `test` runs the simulation).
