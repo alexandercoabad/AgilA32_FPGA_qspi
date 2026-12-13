@@ -7,6 +7,12 @@ FPGA test of the AgilA32 RV32I core together with the AgilA32 QSPI engine on the
 The core writes and reads back 8 bytes on each PSRAM and shows PASS (P A S S) or FAIL (F and the failing chip) on the demoboard's 7-segment display.
 Details, build and load steps: [HARDWARE_QSPI.md](HARDWARE_QSPI.md).
 
+
+
+https://github.com/user-attachments/assets/5d0653eb-1a3a-43cc-bc1a-ef39b8b9e575
+
+
+
 **Status:** simulated and place-and-routed (4,292 of 5,280 logic cells, about 16 MHz maximum clock); not yet run on the QSPI Pmod.
 The simulation uses a hand-written PSRAM model, not a vendor model.
 
